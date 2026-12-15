@@ -1,0 +1,16 @@
+# Secrets / environment
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencies (none are used; here as a safeguard)
+node_modules/
+
+# Editor folders
+.vscode/
+.idea/
+*.swp
