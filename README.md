@@ -29,7 +29,7 @@ python3 -m http.server 8000
 | `js/main.js` | Mobile nav toggle, highlights today's hours (America/New_York) |
 | `assets/favicon.svg` | Simple "AF" favicon made for this draft (not the restaurant's logo) |
 | `_headers` | Security headers for Netlify / Cloudflare Pages (see Security) |
-| `.gitignore` | Ignores env files, OS files, node_modules, editor folders |
+| `.gitignore` | Ignores env files, key/certificate files (`*.pem`, `*.key`), OS files, node_modules, editor folders, local `screenshots-review/` |
 | `README.md` | This file |
 
 ## Sources and verified facts
@@ -47,7 +47,7 @@ Research date: Dec 14, 2026.
 | Other ratings | DoorDash 4.7 (1k+ ratings); Yelp 4.6 (32 reviews); Checkle 4.6 (225+ reviews); RestaurantJump 4.6 (240 reviews); Yahoo Local shows Yelp data as 4.5 (32 reviews) | [DoorDash](https://www.doordash.com/store/24571523), Yelp, Checkle, RestaurantJump, Yahoo Local |
 | Online ordering | DoorDash store page | [DoorDash](https://www.doordash.com/store/24571523) |
 | Services | Dine-in, takeout, delivery, outdoor seating | RestaurantJump, Yelp, Facebook (search snippet) |
-| Facebook | "Afro Fusion Resturant" (misspelled) page | [Facebook](https://www.facebook.com/p/Afro-Fusion-Resturant-100076543364680/) (details from search snippet; the page itself needs a login or blocks fetches) |
+| Facebook | "Afro Fusion Resturant" page | [Facebook](https://www.facebook.com/p/Afro-Fusion-Resturant-100076543364680/) (details from search snippet; the page itself needs a login or blocks fetches) |
 | Menu item names | See menu section | [Checkle menu](https://www.checkle.com/biz/afro-fusion-restaurant-webster/menu), [roostcafeandbistro listing](https://www.roostcafeandbistro.com/afro-fusion-restaurant-01570/) (Nov 2024), [res-menu.net](https://afro-fusion-restaurant.res-menu.net/menu) ("Full Menu Update 2026"), DoorDash |
 
 ### Conflicts and gaps (not guessed, shown as placeholders on the page)
@@ -106,7 +106,7 @@ No reviews, testimonials or photos are presented as the restaurant's. Ratings ar
 - **No forms.** There is no contact, mailing-list or ordering form. Ordering links out to the restaurant's existing DoorDash page. No phone number or email is wired into anything, and there are no `tel:` or `mailto:` links while those details are unconfirmed.
 - **External links** use `target="_blank"` with `rel="noopener noreferrer"`.
 - **No map embed.** Directions open Google Maps in a new tab.
-- **`.gitignore`** covers `.env`, `.env.*`, `.DS_Store`, `Thumbs.db`, `node_modules/`, `.vscode/`, `.idea/`. There are no dependencies, keys or secrets in the project.
+- **`.gitignore`** covers `.env`, `.env.*`, `*.pem`, `*.key`, `.DS_Store`, `Thumbs.db`, `node_modules/`, `.vscode/`, `.idea/`, `screenshots-review/`. There are no dependencies, keys or secrets in the project.
 - `<meta name="robots" content="noindex, nofollow">` keeps search engines from indexing the sample if it is published before the owners approve it. Remove it before a real launch.
 
 ## Checks run
