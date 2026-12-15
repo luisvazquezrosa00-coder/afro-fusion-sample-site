@@ -224,5 +224,5 @@ address { font-style: normal; font-size: 1.1rem; margin-bottom: 1rem; }
 }
 
 @media print {
-  .mobile-bar, .nav-toggle, .sample-banner { display: none; }
+  .mobile-bar, .nav-toggle { display: none; }
 }

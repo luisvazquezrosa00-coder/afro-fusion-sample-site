@@ -14,3 +14,10 @@ node_modules/
 .vscode/
 .idea/
 *.swp
+
+# Keys / certificates
+*.pem
+*.key
+
+# Local review screenshots (not part of the site)
+screenshots-review/
